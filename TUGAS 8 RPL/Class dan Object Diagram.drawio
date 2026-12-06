@@ -1,0 +1,158 @@
+<mxfile host="app.diagrams.net" pages="2">
+  <diagram name="Class Diagram" id="pg0">
+    <mxGraphModel dx="1652" dy="1041" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="470" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="x3" parent="1" style="text;html=1;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontSize=16;fontColor=#000;fontStyle=1;" value="CLASS DIAGRAM&amp;nbsp;" vertex="1">
+          <mxGeometry height="26.4" width="327.5" x="436.2" y="12.8" as="geometry" />
+        </mxCell>
+        <mxCell id="pengguna" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#d9d9d9;strokeColor=#000000;fontColor=#000000;fontSize=14;" value="Pengguna" vertex="1">
+          <mxGeometry height="214" width="260" x="40" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="x4" parent="pengguna" style="text;strokeColor=#000000;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;fontSize=12;" value="-idPengguna : bigint&lt;br&gt;-namaLengkap : varchar(100)&lt;br&gt;-email : varchar(190)&lt;br&gt;-password : varchar(255)&lt;br&gt;-dibuatPada : timestamp" vertex="1">
+          <mxGeometry height="112" width="260" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="x5" parent="pengguna" style="text;strokeColor=#000000;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;fontSize=12;" value="+register()&lt;br&gt;+login()&lt;br&gt;+logout()" vertex="1">
+          <mxGeometry height="72" width="260" y="142" as="geometry" />
+        </mxCell>
+        <mxCell id="riwayat" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#d9d9d9;strokeColor=#000000;fontColor=#000000;fontSize=14;" value="RiwayatKalori" vertex="1">
+          <mxGeometry height="254" width="300" x="440" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="x6" parent="riwayat" style="text;strokeColor=#000000;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;fontSize=12;" value="-idRiwayat : bigint&lt;br&gt;-tanggal : date&lt;br&gt;-jumlahKonsumsi : decimal(10,2)&lt;br&gt;-satuanKonsumsi : varchar(80)&lt;br&gt;-namaMakanan : varchar(500)&lt;br&gt;-jumlahKalori : decimal(10,2)&lt;br&gt;-dibuatPada : timestamp" vertex="1">
+          <mxGeometry height="152" width="300" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="x7" parent="riwayat" style="text;strokeColor=#000000;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;fontSize=12;" value="+tambahRiwayat()&lt;br&gt;+lihatRiwayat()&lt;br&gt;+hapusRiwayat()" vertex="1">
+          <mxGeometry height="72" width="300" y="182" as="geometry" />
+        </mxCell>
+        <mxCell id="bahan" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#d9d9d9;strokeColor=#000000;fontColor=#000000;fontSize=14;" value="BahanMakanan" vertex="1">
+          <mxGeometry height="254" width="280" x="880" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="x8" parent="bahan" style="text;strokeColor=#000000;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;fontSize=12;" value="-idBahan : bigint&lt;br&gt;-namaBahan : varchar(150)&lt;br&gt;-kategori : varchar(30)&lt;br&gt;-kaloriPerSatuan : decimal(10,2)&lt;br&gt;-satuan : varchar(80)&lt;br&gt;-aktif : boolean" vertex="1">
+          <mxGeometry height="132" width="280" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="x9" parent="bahan" style="text;strokeColor=#000000;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;fontSize=12;" value="+lihatBahanAktif()&lt;br&gt;+tambahBahan()&lt;br&gt;+ubahBahan()&lt;br&gt;+ubahStatus()" vertex="1">
+          <mxGeometry height="92" width="280" y="162" as="geometry" />
+        </mxCell>
+        <mxCell id="x10" edge="1" parent="1" source="pengguna" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000;strokeWidth=1.5;endArrow=none;exitX=1;exitY=0.2804;exitDx=0;exitDy=0;entryX=0;entryY=0.2362;entryDx=0;entryDy=0;" target="riwayat">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="x11" parent="1" style="text;html=1;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontSize=12;fontColor=#000;" value="1" vertex="1">
+          <mxGeometry height="20.8" width="19" x="308" y="119.6" as="geometry" />
+        </mxCell>
+        <mxCell id="x12" parent="1" style="text;html=1;align=right;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontSize=12;fontColor=#000;" value="0..*" vertex="1">
+          <mxGeometry height="20.8" width="39.8" x="392.2" y="119.6" as="geometry" />
+        </mxCell>
+        <mxCell id="x13" parent="1" style="text;html=1;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontSize=12;fontColor=#000;" value="mencatat" vertex="1">
+          <mxGeometry height="20.8" width="67.7" x="336.2" y="143.6" as="geometry" />
+        </mxCell>
+        <mxCell id="x14" edge="1" parent="1" source="riwayat" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000;strokeWidth=1.5;endArrow=none;exitX=1;exitY=0.2362;exitDx=0;exitDy=0;entryX=0;entryY=0.2362;entryDx=0;entryDy=0;" target="bahan">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="x15" parent="1" style="text;html=1;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontSize=12;fontColor=#000;" value="0..*" vertex="1">
+          <mxGeometry height="20.8" width="39.8" x="748" y="119.6" as="geometry" />
+        </mxCell>
+        <mxCell id="x16" parent="1" style="text;html=1;align=right;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontSize=12;fontColor=#000;" value="0..1" vertex="1">
+          <mxGeometry height="20.8" width="39.8" x="832.2" y="119.6" as="geometry" />
+        </mxCell>
+        <mxCell id="x17" parent="1" style="text;html=1;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontSize=12;fontColor=#000;" value="berdasarkan" vertex="1">
+          <mxGeometry height="20.8" width="88.6" x="765.7" y="143.6" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Object Diagram" id="pg1">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1180" pageHeight="640" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="x3" parent="1" style="text;html=1;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontSize=16;fontColor=#000;fontStyle=1;" value="OBJECT DIAGRAM" vertex="1">
+          <mxGeometry height="26.4" width="336.8" x="421.6" y="12.8" as="geometry" />
+        </mxCell>
+        <mxCell id="budi" parent="1" style="swimlane;fontStyle=5;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#d9d9d9;strokeColor=#000000;fontColor=#000000;fontSize=14;" value="budi : Pengguna" vertex="1">
+          <mxGeometry height="142" width="280" x="40" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="x4" parent="budi" style="text;strokeColor=#000000;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;fontSize=12;" value="idPengguna = 1&lt;br&gt;namaLengkap = &quot;Budi Santoso&quot;&lt;br&gt;email = &quot;budi@email.com&quot;&lt;br&gt;password = &quot;$2y$10$Hq...&quot;&lt;br&gt;dibuatPada = 2026-12-01 08:00:00" vertex="1">
+          <mxGeometry height="112" width="280" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="r1" parent="1" style="swimlane;fontStyle=5;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#d9d9d9;strokeColor=#000000;fontColor=#000000;fontSize=14;" value="r1 : RiwayatKalori" vertex="1">
+          <mxGeometry height="162" width="330" x="420" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="x5" parent="r1" style="text;strokeColor=#000000;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;fontSize=12;" value="idRiwayat = 1&lt;br&gt;tanggal = 2026-12-05&lt;br&gt;jumlahKonsumsi = 200&lt;br&gt;satuanKonsumsi = &quot;gram&quot;&lt;br&gt;namaMakanan = &quot;Nasi Putih Matang (200 gram)&quot;&lt;br&gt;jumlahKalori = 260.00" vertex="1">
+          <mxGeometry height="132" width="330" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="r2" parent="1" style="swimlane;fontStyle=5;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#d9d9d9;strokeColor=#000000;fontColor=#000000;fontSize=14;" value="r2 : RiwayatKalori" vertex="1">
+          <mxGeometry height="162" width="330" x="420" y="255" as="geometry" />
+        </mxCell>
+        <mxCell id="x6" parent="r2" style="text;strokeColor=#000000;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;fontSize=12;" value="idRiwayat = 2&lt;br&gt;tanggal = 2026-12-05&lt;br&gt;jumlahKonsumsi = 2&lt;br&gt;satuanKonsumsi = &quot;butir besar (50 gram)&quot;&lt;br&gt;namaMakanan = &quot;Telur Rebus (2 butir besar (50 gram))&quot;&lt;br&gt;jumlahKalori = 156.00" vertex="1">
+          <mxGeometry height="132" width="330" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="r3" parent="1" style="swimlane;fontStyle=5;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#d9d9d9;strokeColor=#000000;fontColor=#000000;fontSize=14;" value="r3 : RiwayatKalori" vertex="1">
+          <mxGeometry height="162" width="330" x="420" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="x7" parent="r3" style="text;strokeColor=#000000;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;fontSize=12;" value="idRiwayat = 3&lt;br&gt;tanggal = 2026-12-05&lt;br&gt;jumlahKonsumsi = NULL&lt;br&gt;satuanKonsumsi = NULL&lt;br&gt;namaMakanan = &quot;Sup Ayam Sayuran&quot;&lt;br&gt;jumlahKalori = 300.00" vertex="1">
+          <mxGeometry height="132" width="330" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="nasi" parent="1" style="swimlane;fontStyle=5;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#d9d9d9;strokeColor=#000000;fontColor=#000000;fontSize=14;" value="nasi : BahanMakanan" vertex="1">
+          <mxGeometry height="162" width="290" x="850" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="x8" parent="nasi" style="text;strokeColor=#000000;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;fontSize=12;" value="idBahan = 1&lt;br&gt;namaBahan = &quot;Nasi Putih Matang&quot;&lt;br&gt;kategori = &quot;Karbohidrat&quot;&lt;br&gt;kaloriPerSatuan = 130.00&lt;br&gt;satuan = &quot;100 gram&quot;&lt;br&gt;aktif = 1" vertex="1">
+          <mxGeometry height="132" width="290" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="telur" parent="1" style="swimlane;fontStyle=5;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#d9d9d9;strokeColor=#000000;fontColor=#000000;fontSize=14;" value="telur : BahanMakanan" vertex="1">
+          <mxGeometry height="162" width="290" x="850" y="255" as="geometry" />
+        </mxCell>
+        <mxCell id="x9" parent="telur" style="text;strokeColor=#000000;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;fontSize=12;" value="idBahan = 8&lt;br&gt;namaBahan = &quot;Telur Rebus&quot;&lt;br&gt;kategori = &quot;Protein&quot;&lt;br&gt;kaloriPerSatuan = 78.00&lt;br&gt;satuan = &quot;1 butir besar (50 gram)&quot;&lt;br&gt;aktif = 1" vertex="1">
+          <mxGeometry height="132" width="290" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="x10" edge="1" parent="1" source="budi" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000;strokeWidth=1.5;endArrow=none;exitX=1;exitY=0.5986;exitDx=0;exitDy=0;entryX=0;entryY=0.4938;entryDx=0;entryDy=0;" target="r1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="370" y="300" />
+              <mxPoint x="370" y="140" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="x11" edge="1" parent="1" source="budi" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000;strokeWidth=1.5;endArrow=none;exitX=1;exitY=0.7394;exitDx=0;exitDy=0;entryX=0;entryY=0.4012;entryDx=0;entryDy=0;" target="r2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="x12" edge="1" parent="1" source="budi" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000;strokeWidth=1.5;endArrow=none;exitX=1;exitY=0.8803;exitDx=0;exitDy=0;entryX=0;entryY=0.4938;entryDx=0;entryDy=0;" target="r3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="370" y="340" />
+              <mxPoint x="370" y="530" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="x13" parent="1" style="text;html=1;align=right;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontSize=11;fontColor=#000;" value="mencatat" vertex="1">
+          <mxGeometry height="19.4" width="63" x="301" y="240.3" as="geometry" />
+        </mxCell>
+        <mxCell id="x14" edge="1" parent="1" source="r1" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000;strokeWidth=1.5;endArrow=none;exitX=1;exitY=0.4938;exitDx=0;exitDy=0;entryX=0;entryY=0.4938;entryDx=0;entryDy=0;" target="nasi">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="x15" parent="1" style="text;html=1;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontSize=11;fontColor=#000;" value="berdasarkan" vertex="1">
+          <mxGeometry height="19.4" width="82.2" x="758.9" y="118.3" as="geometry" />
+        </mxCell>
+        <mxCell id="x16" edge="1" parent="1" source="r2" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000;strokeWidth=1.5;endArrow=none;exitX=1;exitY=0.4938;exitDx=0;exitDy=0;entryX=0;entryY=0.4938;entryDx=0;entryDy=0;" target="telur">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="x17" parent="1" style="text;html=1;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontSize=11;fontColor=#000;" value="berdasarkan" vertex="1">
+          <mxGeometry height="19.4" width="82.2" x="758.9" y="313.3" as="geometry" />
+        </mxCell>
+        <mxCell id="x18" parent="1" style="text;html=1;align=left;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontSize=11;fontColor=#000;" value="r3 = catatan manual dari menu/resep (tanpa bahan, idBahan = NULL)" vertex="1">
+          <mxGeometry height="19.4" width="426.7" x="770" y="515.3" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

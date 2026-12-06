@@ -1,0 +1,85 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Halaman-1" id="igXw4sel9moZCFkKBjjl">
+    <mxGraphModel dx="1173" dy="635" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="HRQeP_xSHPccBkYt_Y7q-1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#fa6800;fontColor=#000000;strokeColor=light-dark(#C73500,#FF0000);" value="&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;Pengguna&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="40" x="220" y="571" as="geometry" />
+        </mxCell>
+        <mxCell id="HRQeP_xSHPccBkYt_Y7q-2" edge="1" parent="1" source="HRQeP_xSHPccBkYt_Y7q-1" style="endArrow=none;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;strokeColor=light-dark(#000000,#000000);" target="HRQeP_xSHPccBkYt_Y7q-3" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="260" y="650" as="sourcePoint" />
+            <mxPoint x="420" y="520" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HRQeP_xSHPccBkYt_Y7q-3" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#fa6800;fontColor=#000000;strokeColor=#C73500;" value="Melihat Rekomendasi Menu" vertex="1">
+          <mxGeometry height="50" width="120" x="430" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="HRQeP_xSHPccBkYt_Y7q-5" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;strokeColor=light-dark(#000000,#000000);" target="HRQeP_xSHPccBkYt_Y7q-6" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="250" y="590" as="sourcePoint" />
+            <mxPoint x="420" y="570" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HRQeP_xSHPccBkYt_Y7q-6" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#fa6800;fontColor=#000000;strokeColor=#C73500;" value="Melihat Daftar Menu" vertex="1">
+          <mxGeometry height="50" width="120" x="430" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="HRQeP_xSHPccBkYt_Y7q-7" edge="1" parent="1" source="HRQeP_xSHPccBkYt_Y7q-1" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.044;entryY=0.267;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=light-dark(#000000,#000000);" target="HRQeP_xSHPccBkYt_Y7q-8" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="280" y="650" as="sourcePoint" />
+            <mxPoint x="420" y="660" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HRQeP_xSHPccBkYt_Y7q-8" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#fa6800;fontColor=#000000;strokeColor=#C73500;" value="Melihat Resep Makanan" vertex="1">
+          <mxGeometry height="60" width="120" x="430" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="HRQeP_xSHPccBkYt_Y7q-9" edge="1" parent="1" source="HRQeP_xSHPccBkYt_Y7q-1" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.106;entryY=0.248;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=light-dark(#000000,#000000);" target="HRQeP_xSHPccBkYt_Y7q-10" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="280" y="690" as="sourcePoint" />
+            <mxPoint x="425.28" y="720" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HRQeP_xSHPccBkYt_Y7q-10" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#fa6800;fontColor=#000000;strokeColor=#C73500;" value="Mencatat Menu Makanan dan Menghitung Kalori" vertex="1">
+          <mxGeometry height="70" width="120" x="430" y="750" as="geometry" />
+        </mxCell>
+        <mxCell id="HRQeP_xSHPccBkYt_Y7q-11" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;entryX=0.083;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=light-dark(#000000,#000000);" target="HRQeP_xSHPccBkYt_Y7q-13" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="260" y="590" as="sourcePoint" />
+            <mxPoint x="420" y="790" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HRQeP_xSHPccBkYt_Y7q-13" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#fa6800;fontColor=#000000;strokeColor=#C73500;" value="Melihat Kalori Makanan" vertex="1">
+          <mxGeometry height="60" width="120" x="430" y="830" as="geometry" />
+        </mxCell>
+        <mxCell id="HRQeP_xSHPccBkYt_Y7q-15" edge="1" parent="1" source="HRQeP_xSHPccBkYt_Y7q-1" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.167;entryY=0.571;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=light-dark(#000000,#000000);" target="HRQeP_xSHPccBkYt_Y7q-16" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="260" y="760" as="sourcePoint" />
+            <mxPoint x="420" y="830" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HRQeP_xSHPccBkYt_Y7q-16" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#fa6800;fontColor=#000000;strokeColor=#C73500;" value="Mencari Menu dan Bahan Makanan" vertex="1">
+          <mxGeometry height="70" width="120" x="430" y="900" as="geometry" />
+        </mxCell>
+        <mxCell id="HRQeP_xSHPccBkYt_Y7q-17" edge="1" parent="1" source="HRQeP_xSHPccBkYt_Y7q-1" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0;entryDx=0;entryDy=0;strokeColor=light-dark(#000000,#000000);" target="HRQeP_xSHPccBkYt_Y7q-18" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="270" y="580" as="sourcePoint" />
+            <mxPoint x="410" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HRQeP_xSHPccBkYt_Y7q-18" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#fa6800;fontColor=#000000;strokeColor=#C73500;" value="Registrasi Akun" vertex="1">
+          <mxGeometry height="40" width="120" x="430" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="HRQeP_xSHPccBkYt_Y7q-19" edge="1" parent="1" source="HRQeP_xSHPccBkYt_Y7q-1" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;strokeColor=light-dark(#000000,#000000);" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="270" y="580" as="sourcePoint" />
+            <mxPoint x="430" y="530" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HRQeP_xSHPccBkYt_Y7q-20" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#fa6800;fontColor=#000000;strokeColor=#C73500;" value="Login" vertex="1">
+          <mxGeometry height="40" width="120" x="430" y="510" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
